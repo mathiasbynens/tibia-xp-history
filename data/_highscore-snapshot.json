@@ -10,7 +10,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 2130,
-				"value": 160745758122
+				"value": 160809157479
 			},
 			{
 				"rank": 2,
@@ -25,16 +25,16 @@
 				"name": "Nozyk",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1818,
-				"value": 99973181042
+				"level": 1820,
+				"value": 100226407457
 			},
 			{
 				"rank": 4,
 				"name": "True Abdosz",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1789,
-				"value": 95120845521
+				"level": 1791,
+				"value": 95452386889
 			},
 			{
 				"rank": 5,
@@ -42,7 +42,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1783,
-				"value": 94228592605
+				"value": 94299743179
 			},
 			{
 				"rank": 6,
@@ -50,7 +50,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1756,
-				"value": 89944459259
+				"value": 90089552108
 			},
 			{
 				"rank": 7,
@@ -58,15 +58,15 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1753,
-				"value": 89488864829
+				"value": 89548942967
 			},
 			{
 				"rank": 8,
 				"name": "Mathias Bynens",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1737,
-				"value": 87142809834
+				"level": 1739,
+				"value": 87366596663
 			},
 			{
 				"rank": 9,
@@ -74,15 +74,15 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1724,
-				"value": 85125032380
+				"value": 85130966396
 			},
 			{
 				"rank": 10,
 				"name": "Sinsor",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1678,
-				"value": 78586463177
+				"level": 1679,
+				"value": 78609939983
 			},
 			{
 				"rank": 11,
@@ -90,7 +90,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1589,
-				"value": 66675977575
+				"value": 66710895276
 			},
 			{
 				"rank": 12,
@@ -98,7 +98,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1580,
-				"value": 65541756949
+				"value": 65609241658
 			},
 			{
 				"rank": 13,
@@ -106,47 +106,47 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1539,
-				"value": 60548286358
+				"value": 60611591445
 			},
 			{
 				"rank": 14,
 				"name": "Pastor Koylu",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1528,
-				"value": 59325766169
+				"level": 1531,
+				"value": 59610740653
 			},
 			{
 				"rank": 15,
 				"name": "Mad Bully",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1512,
-				"value": 57397842695
+				"level": 1513,
+				"value": 57500121611
 			},
 			{
 				"rank": 16,
 				"name": "Yes Yes",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1508,
-				"value": 56952177163
+				"level": 1509,
+				"value": 57047288158
 			},
 			{
 				"rank": 17,
 				"name": "Bastu Boris",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1493,
-				"value": 55324626851
+				"level": 1495,
+				"value": 55545061137
 			},
 			{
 				"rank": 18,
 				"name": "Reo Light",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1485,
-				"value": 54460382934
+				"level": 1486,
+				"value": 54530204537
 			},
 			{
 				"rank": 19,
@@ -161,40 +161,40 @@
 				"name": "Gnoors",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1406,
-				"value": 46158192414
+				"level": 1407,
+				"value": 46252590959
 			},
 			{
 				"rank": 21,
 				"name": "Bluemoon Kimimaro",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1404,
-				"value": 45953504068
+				"level": 1405,
+				"value": 46041483703
 			},
 			{
 				"rank": 22,
 				"name": "Zoxerr",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1382,
-				"value": 43810489734
+				"level": 1383,
+				"value": 43903779846
 			},
 			{
 				"rank": 23,
-				"name": "Bigy",
-				"vocation": "Royal Paladin",
-				"world": "Vunira",
-				"level": 1347,
-				"value": 40634662574
-			},
-			{
-				"rank": 24,
 				"name": "Mepak",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
+				"level": 1347,
+				"value": 40555014366
+			},
+			{
+				"rank": 24,
+				"name": "Bigy",
+				"vocation": "Royal Paladin",
+				"world": "Vunira",
 				"level": 1346,
-				"value": 40508411659
+				"value": 40472099894
 			},
 			{
 				"rank": 25,
@@ -202,23 +202,23 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1344,
-				"value": 40347381080
+				"value": 40327756622
 			},
 			{
 				"rank": 26,
 				"name": "Super Pinchito",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1296,
-				"value": 36131367677
+				"level": 1297,
+				"value": 36198509184
 			},
 			{
 				"rank": 27,
 				"name": "Arsany",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1291,
-				"value": 35723127825
+				"level": 1292,
+				"value": 35808809481
 			},
 			{
 				"rank": 28,
@@ -242,15 +242,15 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1260,
-				"value": 33193447634
+				"value": 33227016897
 			},
 			{
 				"rank": 31,
 				"name": "Mazzika Raa",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1244,
-				"value": 31957328887
+				"level": 1245,
+				"value": 32046742562
 			},
 			{
 				"rank": 32,
@@ -258,7 +258,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1236,
-				"value": 31329481647
+				"value": 31356913503
 			},
 			{
 				"rank": 33,
@@ -266,7 +266,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1233,
-				"value": 31161705512
+				"value": 31163168438
 			},
 			{
 				"rank": 34,
@@ -289,8 +289,8 @@
 				"name": "Violent Wolf",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1222,
-				"value": 30291113665
+				"level": 1224,
+				"value": 30417026890
 			},
 			{
 				"rank": 37,
@@ -298,31 +298,31 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1220,
-				"value": 30155501164
+				"value": 30165951397
 			},
 			{
 				"rank": 38,
 				"name": "Nagrix",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1212,
-				"value": 29542601644
+				"level": 1210,
+				"value": 29427944445
 			},
 			{
 				"rank": 39,
 				"name": "Krysson",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1181,
-				"value": 27363222022
+				"level": 1182,
+				"value": 27436821725
 			},
 			{
 				"rank": 40,
 				"name": "Pumpamm",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1179,
-				"value": 27224032854
+				"level": 1180,
+				"value": 27245262054
 			},
 			{
 				"rank": 41,
@@ -330,7 +330,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1176,
-				"value": 27007073234
+				"value": 27020496491
 			},
 			{
 				"rank": 42,
@@ -338,7 +338,7 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1171,
-				"value": 26647033331
+				"value": 26655524992
 			},
 			{
 				"rank": 43,
@@ -346,15 +346,15 @@
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
 				"level": 1165,
-				"value": 26260767650
+				"value": 26263040097
 			},
 			{
 				"rank": 44,
 				"name": "Xardasek Haze",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1153,
-				"value": 25453517257
+				"level": 1154,
+				"value": 25509114110
 			},
 			{
 				"rank": 45,
@@ -369,40 +369,40 @@
 				"name": "Maan Temor",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1140,
-				"value": 24590549353
+				"level": 1141,
+				"value": 24638341060
 			},
 			{
 				"rank": 47,
 				"name": "King Baani",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1135,
-				"value": 24281730515
+				"level": 1137,
+				"value": 24372097666
 			},
 			{
 				"rank": 48,
 				"name": "Steelheart Dianstia",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1135,
-				"value": 24244831600
+				"level": 1136,
+				"value": 24306835279
 			},
 			{
 				"rank": 49,
 				"name": "Dariuszek Paluszek",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1129,
-				"value": 23896037401
+				"level": 1128,
+				"value": 23845574913
 			},
 			{
 				"rank": 50,
 				"name": "Its Marvell",
 				"vocation": "Royal Paladin",
 				"world": "Vunira",
-				"level": 1119,
-				"value": 23269806672
+				"level": 1118,
+				"value": 23217409330
 			}
 		],
 		"highscore_page": {
