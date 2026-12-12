@@ -1,6 +1,8 @@
 import * as fs from 'node:fs/promises';
+import { getDateIds } from './date-utils.mjs';
 
 const CHARACTER_NAME = 'Mathias Bynens';
+const HISTORY_FILE_PATH = './data/xp-history.json';
 const PATH_TO_SNAPSHOT = './data/_highscore-snapshot.json';
 
 const pad = (number, length) => {
@@ -74,40 +76,23 @@ const getHighscoreData = async (page = 1) => {
 	return getHighscoreData(page + 1);
 };
 
+const { today } = getDateIds();
+const xpHistory = JSON.parse(await fs.readFile(HISTORY_FILE_PATH, 'utf8'));
+if (Object.hasOwn(xpHistory, today)) {
+	console.log(`Data already contains an entry for ${today}.`);
+	process.exit(0);
+}
+
 const todaysData = await getHighscoreData();
 console.log(todaysData);
 
-const isoDate = (date) => {
-	return date.toISOString().slice(0, 10);
-};
+xpHistory[today] = todaysData;
+await fs.writeFile(
+	HISTORY_FILE_PATH,
+	stringifyHistory(xpHistory)
+);
 
-const getDateIds = () => {
-	const date = new Date();
-	const today = isoDate(date);
-	date.setDate(date.getDate() - 1);
-	const yesterday = isoDate(date);
-	return {
-		yesterday,
-		today,
-	};
-};
-
-{
-	const {today} = getDateIds();
-	const HISTORY_FILE_PATH = './data/xp-history.json';
-	const xpHistory = JSON.parse(await fs.readFile(HISTORY_FILE_PATH, 'utf8'));
-	if (Object.hasOwn(xpHistory, today)) {
-		throw new Error(`Data already contains an entry for ${today}.`);
-	} else {
-		xpHistory[today] = todaysData;
-	}
-	await fs.writeFile(
-		HISTORY_FILE_PATH,
-		stringifyHistory(xpHistory)
-	);
-
-	await fs.writeFile('./data/latest.json', stringify({
-		date: today,
-		...todaysData,
-	}));
-}
+await fs.writeFile('./data/latest.json', stringify({
+	date: today,
+	...todaysData,
+}));
